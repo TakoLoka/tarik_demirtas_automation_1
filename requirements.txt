@@ -1,0 +1,4 @@
+selenium==4.35.0 # Latest Stable Selenium
+webdriver-manager==4.0.2 # Latest Stable Driver Manager for Python
+pytest==8.4.2
+python-dotenv==1.1.1
